@@ -1,12 +1,5 @@
 import React, { useId } from 'react';
-import './dashboard.css';
-
-export const categoryNames = {
-  trip: 'Trip',
-  event_expense: 'Event / expense',
-  reminder: 'Reminder',
-  note: 'Note',
-};
+import { categoryNames } from './MemoryCard';
 
 export function cleanCardFields({ category, title, summary, details }) {
   return {

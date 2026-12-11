@@ -1,9 +1,10 @@
+import '@fontsource-variable/instrument-sans'
+import './base.css'
 import React, { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { createClient } from '@supabase/supabase-js'
 import Welcome from './Welcome'
 import Dashboard from './Dashboard'
-import './base.css'
 
 // The defaults are the public browser credentials for this deployment.
 const db = createClient(
