@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.vercel/
+.taste-skill/
+shots/
+supabase/.temp/
+supabase/.branches/
+.DS_Store
